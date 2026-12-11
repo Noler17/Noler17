@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi there, I'm Mohammed Nooh 👋
 
-<!--
-**Noler17/Noler17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a 2nd-year Computer Science & Engineering student at **Mangalore Institute of Technology and Engineering (MITE)**, interested in **Web Application Development** and **Software Engineering**.
 
-Here are some ideas to get you started:
+#### 🛠️ Skills & Learning
+- **Languages:** Java, C, Python
+- **Exploring:** Artificial Intelligence basics
+- **Next up:** HTML, CSS, Frontend & Backend Web Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🎯 Current Focus
+- Building hands-on coding & web projects
+- Preparing to participate in hackathons
+
+#### 📫 Connect with me
+- [LinkedIn](https://www.linkedin.com/in/mohammed-nooh-337850343/)
